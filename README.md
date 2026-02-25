@@ -1,0 +1,2 @@
+# school-projects
+This is a repository for my school projects.
